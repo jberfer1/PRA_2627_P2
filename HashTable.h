@@ -7,7 +7,7 @@
 #include "Dict.h"
 #include "TableEntry.h"
 
-#include "../../P1/PRA_2627_P1/ListLinked.h" // ¡ADAPTA A TU RUTA!
+#include "../PRA_2627_P1/ListLinked.h"
 
 template <typename V>
 class HashTable : public Dict<V> {
